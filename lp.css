@@ -32,3 +32,7 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margi
 footer .langs b{color:var(--ink);font-weight:600}
 footer p{margin:14px 0 0;font-size:12px}
 @media (max-width:640px){.shots{height:360px;margin-top:40px}.print{width:180px}.mine{left:2%}.friend{right:2%;top:60px}.feat{padding:36px 0}}
+.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:48px max(16px,calc((100vw - 1100px)/2)) 24px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gallery::-webkit-scrollbar{display:none}
+.gallery img{flex:0 0 auto;width:min(260px,62vw);height:auto;aspect-ratio:865/1536;object-fit:cover;border-radius:18px;scroll-snap-align:center;background:#111}
+@media (min-width:1400px){.gallery{justify-content:center}}
