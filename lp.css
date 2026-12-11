@@ -36,3 +36,6 @@ footer p{margin:14px 0 0;font-size:12px}
 .gallery::-webkit-scrollbar{display:none}
 .gallery img{flex:0 0 auto;width:min(260px,62vw);height:auto;aspect-ratio:865/1536;object-fit:cover;border-radius:18px;scroll-snap-align:center;background:#111}
 @media (min-width:1400px){.gallery{justify-content:center}}
+.feat .shot{display:flex;justify-content:center;gap:16px;margin-top:28px}
+.feat .shot img{width:min(280px,70vw);height:auto;aspect-ratio:865/1536;object-fit:cover;border-radius:18px;background:#111}
+.feat .shot:has(img+img) img{width:min(260px,42vw)}
